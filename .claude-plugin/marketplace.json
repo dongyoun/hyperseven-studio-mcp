@@ -1,0 +1,12 @@
+{
+  "name": "hyperseven-studio",
+  "description": "Plugin for HyperSeven Studio",
+  "owner": { "name": "HyperSeven Labs", "email": "hypersevenlabs@gmail.com" },
+  "plugins": [
+    {
+      "name": "hyperseven-studio",
+      "source": "./plugins/hyperseven-studio",
+      "description": "Write songs as notes that the person can edit afterwards, with 93 instruments."
+    }
+  ]
+}

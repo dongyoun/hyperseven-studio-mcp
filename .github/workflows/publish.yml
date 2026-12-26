@@ -1,0 +1,34 @@
+name: Publish
+
+# A version tag builds the MCPB bundle and attaches it to a GitHub release.
+# The MCP registry entry (com.hypersevenlabs/hyperseven-studio) is published separately, with the key of the company domain.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Check that the versions match the tag
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          node -e '
+            const r = (f) => JSON.parse(require("fs").readFileSync(f, "utf8"))
+            const got = [r("server.json").version, r("mcpb/manifest.json").version, r("plugins/hyperseven-studio/.claude-plugin/plugin.json").version]
+            if (got.some((v) => v !== process.argv[1])) { console.error("version mismatch", got); process.exit(1) }
+            if (!r("server.json").packages[0].identifier.includes("/v" + process.argv[1] + "/")) { console.error("release URL does not match the tag"); process.exit(1) }
+          ' "$V"
+      - name: Build the bundle
+        run: ./pack.sh
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" hyperseven-studio-mcp.mcpb --title "$GITHUB_REF_NAME" --generate-notes

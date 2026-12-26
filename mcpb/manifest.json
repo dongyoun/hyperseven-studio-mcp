@@ -1,0 +1,21 @@
+{
+  "manifest_version": "0.3",
+  "name": "hyperseven-studio-mcp",
+  "display_name": "HyperSeven Studio",
+  "version": "0.1.0",
+  "description": "Connects to the MCP server inside the HyperSeven Studio app: songs written as notes that you can edit.",
+  "author": { "name": "HyperSeven Labs", "email": "hypersevenlabs@gmail.com", "url": "https://hypersevenlabs.com" },
+  "repository": { "type": "git", "url": "https://github.com/dongyoun/hyperseven-studio-mcp" },
+  "homepage": "https://hypersevenlabs.com/en/studio",
+  "support": "https://github.com/dongyoun/hyperseven-studio-mcp/issues",
+  "icon": "icon.png",
+  "license": "MIT",
+  "privacy_policies": ["https://hypersevenlabs.com/en/privacy"],
+  "server": {
+    "type": "node",
+    "entry_point": "server/launch.mjs",
+    "mcp_config": { "command": "node", "args": ["${__dirname}/server/launch.mjs"], "env": {} }
+  },
+  "tools_generated": true,
+  "compatibility": { "platforms": ["darwin", "linux"], "runtimes": { "node": ">=18.0.0" } }
+}

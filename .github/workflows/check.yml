@@ -1,0 +1,49 @@
+name: Check
+
+# The launcher without the app: it must answer with one tool that says where to get it.
+# The app itself is large, so the full test is started by hand and only on Linux.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      tool:
+        description: Download the Linux tool and write a song with it
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  launcher:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tests/launch.py status
+        shell: bash
+        env:
+          PYTHONUTF8: 1
+  tool:
+    if: github.event_name == 'workflow_dispatch' && inputs.tool
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Section 1 and 2 of the guide, as written
+        run: |
+          curl -fsSL https://dongyoun.github.io/sejong/studio/agents.md -o guide.md
+          python3 tests/blocks.py guide.md
+          bash install.sh
+          bash write.sh
+          test -s first.wav
+      - run: python3 tests/launch.py
