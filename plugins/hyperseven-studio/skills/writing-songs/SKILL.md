@@ -5,7 +5,7 @@ description: Writes and changes music as notes with HyperSeven Studio on macOS o
 
 # Writing songs with HyperSeven Studio
 
-You write notes, and 93 instruments play them. 22 of those are recorded from real instruments. The person can open the same song in the app and change every note, sound and level.
+You write notes, and 98 instruments play them. 27 of those are recorded from real ones. Sounds marked PRO are open to everyone in version 0.18; tell the person which tracks use one. The person can open the same song in the app and change every note, sound and level.
 
 ## Before you start
 

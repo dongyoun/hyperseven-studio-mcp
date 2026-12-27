@@ -8,7 +8,7 @@
 
 An MCP server, a skill and a command line that let AI agents such as Claude Code and Codex write music **as notes on instruments**. You open the same song in the app and move a note, swap an instrument or change the mix. The agent reads what you changed and goes on from there.
 
-- 93 instruments, 22 of them recorded from real ones: pianos, a 1977 electric piano, basses, guitars, strings, a cello, horns, a flute, vibraphone, drum kits and hand percussion.
+- 98 instruments, 27 of them recorded from real ones: pianos, a 1977 electric piano, a pipe organ, basses, a double bass, guitars, strings, a cello, horns, a tenor saxophone, a flute, a low voice on "ah", vibraphone, drum kits and hand percussion. Five of them are marked PRO and are open to everyone in this version.
 - The agent cannot hear the song, so it measures it: loudness, balance, the level of every track, and what stands out.
 - Saves a WAV, one WAV for every track, or MIDI. Reads MIDI files too.
 - Everything runs on your computer. The tool needs no account and opens no network connection.
@@ -54,21 +54,21 @@ On Linux, use the path of `hsstudio` in the folder you unpacked. **Skill only**:
 
 ### What happened when we tried it
 
-On 27 December 2026 we connected version 0.17 to a new Claude Code session and sent the request above, without the last sentence. It read the guide, chose the sounds, wrote the song, measured it, changed it once and measured again. After 39 seconds there was a song folder and a WAV file.
+On 27 December 2026 we connected version 0.18 to a new Claude Code session and sent the request above, without the last sentence. It read the guide, chose the sounds, wrote the song, measured it, changed it, measured again and made one last small change. After 36 seconds there was a song folder and a WAV file.
 
 ### What it does not do
 
-- It does not sing, and it does not turn one sentence into a finished recording. The agent writes the notes.
+- It does not sing words, and it does not turn one sentence into a finished recording. The agent writes the notes.
 - It does not open project files of other music programs. MIDI goes in and out.
 - The app where you edit is for macOS only. There is no Windows version.
-- The app is large: the download is about 0.9 GB for macOS and 0.6 GB for Linux.
+- The app is large: the download is about 1.3 GB for macOS and 0.7 GB for Linux.
 - The measurements find a buried bass or a flat mix. They do not say whether the song is good. That part is yours.
 
 ## 한국어
 
 Claude Code, Codex 같은 AI 에이전트가 음악을 **악기의 음표로** 쓰게 하는 MCP 서버와 스킬, 명령줄입니다. 같은 곡을 앱에서 열어 음을 옮기고, 악기를 바꾸고, 소리를 다듬을 수 있습니다. 고친 곡을 내보내면 AI가 거기서부터 이어 씁니다.
 
-- 악기 93종이 들어 있고, 그 가운데 22종은 실제 악기를 녹음했습니다.
+- 악기 98종이 들어 있고, 그 가운데 27종은 실제 소리를 녹음했습니다. 다섯은 PRO 표시가 있고, 이 버전에서는 누구나 쓸 수 있습니다.
 - AI는 소리를 듣지 못하므로 음량, 균형, 트랙마다의 크기를 재고 튀는 곳을 찾습니다.
 - WAV와 트랙별 파일, MIDI로 저장합니다. MIDI 파일을 읽을 수도 있습니다.
 - 모두 이 컴퓨터에서 돕니다. 이 도구는 로그인이 필요 없고 인터넷에 연결하지 않습니다.
@@ -94,14 +94,14 @@ claude plugin install hyperseven-studio@hyperseven-studio
 
 ### 안 되는 것
 
-- 노래를 부르거나, 한 문장을 완성된 음원으로 바꾸지는 않습니다. AI가 음표를 씁니다.
+- 가사를 부르거나, 한 문장을 완성된 음원으로 바꾸지는 않습니다. AI가 음표를 씁니다.
 - 다른 음악 프로그램의 작업 파일은 열지 않습니다. MIDI로 주고받습니다.
 - 곡을 고치는 앱은 맥에서만 됩니다. 윈도우용은 없습니다.
-- 앱이 큽니다. 맥용은 약 0.9GB, 리눅스용은 약 0.6GB를 받습니다.
+- 앱이 큽니다. 맥용은 약 1.3GB, 리눅스용은 약 0.7GB를 받습니다.
 
 ## Who makes this
 
-HyperSeven Labs makes the app and this repository. An AI wrote this page, and we ran what it describes with version 0.17 on macOS.
+HyperSeven Labs makes the app and this repository. An AI wrote this page, and we ran what it describes with version 0.18 on macOS.
 
 The files in this repository are under the MIT licence. The app is a separate, closed-source product with its own [terms](https://hypersevenlabs.com/en/terms). The songs you make are yours to release and sell. The sound files of the instruments, loops and example songs may be used in your music, but not taken out and shared as a sound library.
 

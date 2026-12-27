@@ -23,7 +23,7 @@ if (app) {
 } else {
   const guide = 'https://hypersevenlabs.com/studio/agents.md'
   const text = {
-    darwin: `HyperSeven Studio is not installed on this computer. It needs macOS 15 or later and about 3 GB of free space. The person can get it at https://hypersevenlabs.com/en/studio . If you install it for them, ask first and follow section 1 of ${guide} . If it is somewhere else, set HYPERSEVEN_STUDIO to the path of the hsstudio file inside the app. Then restart this session.`,
+    darwin: `HyperSeven Studio is not installed on this computer. It needs macOS 15 or later and about 4 GB of free space. The person can get it at https://hypersevenlabs.com/en/studio . If you install it for them, ask first and follow section 1 of ${guide} . If it is somewhere else, set HYPERSEVEN_STUDIO to the path of the hsstudio file inside the app. Then restart this session.`,
     linux: `The HyperSeven Studio command line is not at its usual path on this computer. Ask the person first, because the download is large, then follow section 1 of ${guide} . It goes into ~/.local/opt/hyperseven-studio-tool. If it is somewhere else, set HYPERSEVEN_STUDIO to the path of the hsstudio file. Then restart this session.`,
   }[process.platform] ?? `HyperSeven Studio runs on macOS 15 or later, and its command line also runs on Linux. There is no version for this system. More: ${guide}`
   const reply = (id, result) => process.stdout.write(JSON.stringify({ jsonrpc: '2.0', id, result }) + '\n')
@@ -32,7 +32,7 @@ if (app) {
     try { m = JSON.parse(line) } catch { return }
     if (m.id === undefined) return
     if (m.method === 'initialize')
-      reply(m.id, { protocolVersion: m.params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'hyperseven-studio', version: '0.1.0' } })
+      reply(m.id, { protocolVersion: m.params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'hyperseven-studio', version: '0.1.1' } })
     else if (m.method === 'tools/list')
       reply(m.id, { tools: [{ name: 'installation_status', title: 'Installation status', description: 'Reports whether HyperSeven Studio is installed on this computer and where to get it.', inputSchema: { type: 'object', properties: {} }, annotations: { title: 'Installation status', readOnlyHint: true } }] })
     else if (m.method === 'tools/call') reply(m.id, { content: [{ type: 'text', text }] })

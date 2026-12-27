@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.hypersevenlabs/hyperseven-studio",
   "title": "HyperSeven Studio",
-  "description": "Write songs as editable notes on 93 instruments, measure the mix, export WAV or MIDI. macOS, Linux.",
-  "version": "0.1.0",
+  "description": "Write songs as editable notes on 98 instruments, measure the mix, export WAV or MIDI. macOS, Linux.",
+  "version": "0.1.1",
   "websiteUrl": "https://hypersevenlabs.com/en/studio",
   "repository": {
     "url": "https://github.com/dongyoun/hyperseven-studio-mcp",
@@ -12,7 +12,7 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/dongyoun/hyperseven-studio-mcp/releases/download/v0.1.0/hyperseven-studio-mcp.mcpb",
+      "identifier": "https://github.com/dongyoun/hyperseven-studio-mcp/releases/download/v0.1.1/hyperseven-studio-mcp.mcpb",
       "fileSha256": "3e1a3572defff2ba081653318aa3dad6ed1bf6711d7d76a09dd87508b874e62d",
       "transport": {
         "type": "stdio"
