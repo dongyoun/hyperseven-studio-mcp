@@ -13,7 +13,7 @@
     {
       "registryType": "mcpb",
       "identifier": "https://github.com/dongyoun/hyperseven-studio-mcp/releases/download/v0.1.1/hyperseven-studio-mcp.mcpb",
-      "fileSha256": "3e1a3572defff2ba081653318aa3dad6ed1bf6711d7d76a09dd87508b874e62d",
+      "fileSha256": "14b580851edb9ba463ad6aaec7ee5ab931244d4aca34391550bedf99f50488b8",
       "transport": {
         "type": "stdio"
       }
