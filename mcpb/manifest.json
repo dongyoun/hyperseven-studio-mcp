@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "hyperseven-studio-mcp",
   "display_name": "HyperSeven Studio",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Connects to the MCP server inside the HyperSeven Studio app: songs written as notes that you can edit.",
   "author": { "name": "HyperSeven Labs", "email": "hypersevenlabs@gmail.com", "url": "https://hypersevenlabs.com" },
   "repository": { "type": "git", "url": "https://github.com/dongyoun/hyperseven-studio-mcp" },

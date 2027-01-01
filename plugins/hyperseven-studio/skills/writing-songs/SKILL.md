@@ -5,7 +5,7 @@ description: Writes and changes music as notes with HyperSeven Studio on macOS o
 
 # Writing songs with HyperSeven Studio
 
-You write notes, and 98 instruments play them. 27 of those are recorded from real ones. Sounds marked PRO are open to everyone in version 0.18; tell the person which tracks use one. The person can open the same song in the app and change every note, sound and level.
+You write notes, and 98 instruments play them. 27 of those are recorded from real ones. The person can open the same song in the app and change every note, sound and level.
 
 ## Before you start
 
@@ -22,7 +22,7 @@ You write notes, and 98 instruments play them. 27 of those are recorded from rea
 5. Measure again, then save a WAV, separate tracks or MIDI with `studio_export`.
 6. Give the person the `.madi` folder as well as the audio. On a Mac, `studio_open` shows the song in the app. Ask before you open a window.
 
-To change a song, read it first with `studio_read`. When the person has edited it in the app, ask them to export the project folder and go on from that folder.
+To change a song, read it first with `studio_read`. `studio_changes` lists what your last write changed. A write stops when the person edited those bars after your last read: read them again and keep the person's version unless they ask you to replace it. When the person has edited it in the app, ask them to export the project folder and go on from that folder.
 
 ## Tell the person
 

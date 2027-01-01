@@ -1,7 +1,7 @@
 {
   "name": "hyperseven-studio",
   "displayName": "HyperSeven Studio",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Write and change songs as notes with HyperSeven Studio, a music production app for macOS with a command line that also runs on Linux. 98 instruments, 27 of them recorded from real ones. The person can edit every note in the app.",
   "author": { "name": "HyperSeven Labs", "email": "hypersevenlabs@gmail.com", "url": "https://hypersevenlabs.com" },
   "homepage": "https://hypersevenlabs.com/en/studio",

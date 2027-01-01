@@ -2,14 +2,16 @@
 
 **[English](#english) | [한국어](#한국어)**
 
-![HyperSeven Studio with eight tracks of notes and the piano roll open](images/studio.png)
+![HyperSeven Studio playing a song, with its tracks, the chord pads and the spectrum](images/studio.png)
 
 ## English
 
 An MCP server, a skill and a command line that let AI agents such as Claude Code and Codex write music **as notes on instruments**. You open the same song in the app and move a note, swap an instrument or change the mix. The agent reads what you changed and goes on from there.
 
-- 98 instruments, 27 of them recorded from real ones: pianos, a 1977 electric piano, a pipe organ, basses, a double bass, guitars, strings, a cello, horns, a tenor saxophone, a flute, a low voice on "ah", vibraphone, drum kits and hand percussion. Five of them are marked PRO and are open to everyone in this version.
+- 98 instruments, 27 of them recorded from real ones: pianos, a 1977 electric piano, a pipe organ, basses, a double bass, guitars, strings, a cello, horns, a muted trumpet, a tenor saxophone, a flute, a low voice on "ah", vibraphone, thumb piano, drum kits and hand percussion.
+- A six-band EQ, tape and a guitar amplifier on every track. One number takes the amplifier from light breakup to full distortion.
 - The agent cannot hear the song, so it measures it: loudness, balance, the level of every track, and what stands out.
+- It shows what it changed, note by note, and it stops before writing over bars you edited after its last read.
 - Saves a WAV, one WAV for every track, or MIDI. Reads MIDI files too.
 - Everything runs on your computer. The tool needs no account and opens no network connection.
 
@@ -68,12 +70,14 @@ On 27 December 2026 we connected version 0.18 to a new Claude Code session and s
 
 Claude Code, Codex 같은 AI 에이전트가 음악을 **악기의 음표로** 쓰게 하는 MCP 서버와 스킬, 명령줄입니다. 같은 곡을 앱에서 열어 음을 옮기고, 악기를 바꾸고, 소리를 다듬을 수 있습니다. 고친 곡을 내보내면 AI가 거기서부터 이어 씁니다.
 
-- 악기 98종이 들어 있고, 그 가운데 27종은 실제 소리를 녹음했습니다. 다섯은 PRO 표시가 있고, 이 버전에서는 누구나 쓸 수 있습니다.
+- 악기 98종이 들어 있고, 그 가운데 27종은 실제 소리를 녹음했습니다.
+- 트랙마다 여섯 대역 EQ와 테이프, 기타 앰프가 있습니다. 앰프는 값 하나로 살짝 거친 소리부터 두꺼운 디스토션까지 바꿉니다.
 - AI는 소리를 듣지 못하므로 음량, 균형, 트랙마다의 크기를 재고 튀는 곳을 찾습니다.
+- 무엇을 바꿨는지 음 하나까지 보여 주고, 사람이 그 사이에 고친 마디는 덮어쓰기 전에 멈춥니다.
 - WAV와 트랙별 파일, MIDI로 저장합니다. MIDI 파일을 읽을 수도 있습니다.
 - 모두 이 컴퓨터에서 돕니다. 이 도구는 로그인이 필요 없고 인터넷에 연결하지 않습니다.
 
-[하이퍼세븐 스튜디오](https://hypersevenlabs.com/studio?s=gh)는 macOS 15 이상에서 쓰는 음악 제작 앱입니다. 명령줄과 MCP 서버는 리눅스에서도 됩니다.
+[하이퍼세븐 스튜디오](https://hypersevenlabs.com/ko/studio?s=gh)는 macOS 15 이상에서 쓰는 음악 제작 앱입니다. 명령줄과 MCP 서버는 리눅스에서도 됩니다.
 
 ### AI에게 맡기기
 
@@ -101,7 +105,7 @@ claude plugin install hyperseven-studio@hyperseven-studio
 
 ## Who makes this
 
-HyperSeven Labs makes the app and this repository. An AI wrote this page, and we ran what it describes with version 0.18 on macOS.
+HyperSeven Labs makes the app and this repository. An AI wrote this page, and we ran what it describes with version 2027.0 on macOS.
 
 The files in this repository are under the MIT licence. The app is a separate, closed-source product with its own [terms](https://hypersevenlabs.com/en/terms). The songs you make are yours to release and sell. The sound files of the instruments, loops and example songs may be used in your music, but not taken out and shared as a sound library.
 
